@@ -43,7 +43,7 @@ const popupConfig = {
 const widgetFrameConfig = {
   "uid": "custom_frame_itsduyah",
   "url": "https://i.ibb.co/1Yt1Dzzy/Shin-chan-1.png", // Dán link ảnh khung viền PNG trong suốt của BẠN vào đây (để trống = không dùng khung)
-  "placement": "below", // "below" (nằm dưới) hoặc "above" (nằm đè lên viền widget)
+  "placement": "above", // "below" (nằm dưới) hoặc "above" (nằm đè lên viền widget)
   "use_local_time_zone": true,
   "start_at": "2020-01-01T00:00:00",
   "end_at": "2099-12-31T23:59:59"
@@ -85,7 +85,7 @@ const overlayDynamicCaptions = [
 // =============================================================================
 const overlayItems = [
   {
-    "section": "👑 Độc Quyền DN",
+    "section": "👑 Độc quyền itsduyah",
     "items": [
       // -----------------------------------------------------------------------
       // 👑 NÚT 1: TÊN BẠN / ADMIN
@@ -108,18 +108,18 @@ const overlayItems = [
           "max_lines": 1,
           "text": "itsduyah",
           "localized_text": {
-            "en": "dn",
-            "vn": "dn"
+            "en": "itsduyah",
+            "vn": "itsduyah"
           },
           "text_color": "#FFFFFF",
           "type": "static_content"
         }
       },
       // -----------------------------------------------------------------------
-      // 🌐 NÚT 2: ĐÂY CHÍNH LÀ NÚT "dn.COM" (Bạn sửa tên ở 'vn' và 'text')
+      // 🌐 NÚT 2: ĐÂY CHÍNH LÀ NÚT "itsduyah.COM" (Bạn sửa tên ở 'vn' và 'text')
       // -----------------------------------------------------------------------
       {
-        "overlay_id": "caption:dn_web",
+        "overlay_id": "caption:itsduyah_web",
         "source": "remote",
         "caption": {
           "background": {
@@ -134,10 +134,10 @@ const overlayItems = [
             "type": "emoji"
           },
           "max_lines": 1,
-          "text": "Two ( DN )",
+          "text": "fb.com/itsduyah",
           "localized_text": {
-            "en": "Two ( DN )",
-            "vn": "Two ( DN )"
+            "en": "fb.com/itsduyah",
+            "vn": "fb.com/itsduyah"
           },
           "text_color": "#00E5FF",
           "type": "static_content"
@@ -161,10 +161,10 @@ const overlayItems = [
             "type": "emoji"
           },
           "max_lines": 1,
-          "text": "LocketGOLD",
+          "text": "LOCKET GOLD",
           "localized_text": {
-            "en": "LocketGOLD",
-            "vn": "LocketGOLD"
+            "en": "LOCKET GOLD",
+            "vn": "LOCKET GOLD"
           },
           "text_color": "#1A1A1A",
           "type": "static_content"
@@ -573,10 +573,10 @@ const overlayItems = [
     ]
   },
   {
-    "section": "🎨 Decorative by Two ( DN )",
+    "section": "🎨 Decorative by itsduyah",
     "items": [
       {
-        "overlay_id": "caption:lamdev",
+        "overlay_id": "caption:itsduyah",
         "source": "remote",
         "caption": {
           "background": {
@@ -587,7 +587,7 @@ const overlayItems = [
             ]
           },
           "max_lines": 1,
-          "text": "💻 dn",
+          "text": "💻 itsduyah",
           "text_color": "#183153",
           "type": "static_content"
         }
