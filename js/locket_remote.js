@@ -21,11 +21,11 @@ const popupConfig = {
   "tag": "LOCKET GOLD",
   "tag_gradient": true,
   "tag_style": "gold_gradient",
-  "title": "Thông Báo ! ✨",
+  "title": "Mở khoá Locket Gold 💛 thành công",
   "feature_set": [
     {
-      "title": "Cao Dương Nghĩa (Two) 💛",
-      "body": "Đã kích hoạt thành công Locket Gold VIP 💛",
+      "title": "Nhớ follow kênh phở bò: itsduyah ✨",
+      "body": "Chúc bạn dùng Locket vui vẻ và lưu giữ nhiều kỉ niệm đẹp.",
       "imageURL": "https://raw.githubusercontent.com/Two1710/Locket-DN/refs/heads/main/assets/banner.jpg"
     }
   ],
@@ -41,8 +41,8 @@ const popupConfig = {
 // (Bạn có thể thay đổi link ảnh PNG khung viền trong suốt của bạn tại đây)
 // =============================================================================
 const widgetFrameConfig = {
-  "uid": "custom_frame_dn",
-  "url": "", // Dán link ảnh khung viền PNG trong suốt của BẠN vào đây (để trống = không dùng khung)
+  "uid": "custom_frame_itsduyah",
+  "url": "https://i.ibb.co/1Yt1Dzzy/Shin-chan-1.png", // Dán link ảnh khung viền PNG trong suốt của BẠN vào đây (để trống = không dùng khung)
   "placement": "below", // "below" (nằm dưới) hoặc "above" (nằm đè lên viền widget)
   "use_local_time_zone": true,
   "start_at": "2020-01-01T00:00:00",
@@ -54,10 +54,10 @@ const widgetFrameConfig = {
 // (Mỗi dòng là 1 nhãn, bạn có thể thêm mới, xóa bớt hoặc đảo vị trí nhãn)
 // =============================================================================
 const overlayDynamicCaptions = [
-  "dn_vip",      // Nút 1: Tên cá nhân / Admin
-  "dn_web",      // Nút 2: Website / Kênh (Trước đây là dn.COM)
-  "dn_gold",     // Nút 3: Locket Gold (Trước đây là LocketLAM)
-  "dn_quote",    // Nút 4: Slogan / Quote (Bug là tính năng)
+  "itsduyah_vip",      // Nút 1: Tên cá nhân / Admin
+  "itsduyah_web",      // Nút 2: Website / Kênh (Trước đây là itsduyah.COM)
+  "itsdutah_gold",     // Nút 3: Locket Gold (Trước đây là LocketLAM)
+  "itsduyah_quote",    // Nút 4: Slogan / Quote (Bug là tính năng)
   "standard",
   "poll",
   "color_palette",
@@ -91,7 +91,7 @@ const overlayItems = [
       // 👑 NÚT 1: TÊN BẠN / ADMIN
       // -----------------------------------------------------------------------
       {
-        "overlay_id": "caption:dn_vip",
+        "overlay_id": "caption:itsduyah_vip",
         "source": "remote",
         "caption": {
           "background": {
@@ -106,7 +106,7 @@ const overlayItems = [
             "type": "emoji"
           },
           "max_lines": 1,
-          "text": "dn",
+          "text": "itsduyah",
           "localized_text": {
             "en": "dn",
             "vn": "dn"
